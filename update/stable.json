@@ -1,0 +1,9 @@
+{
+  "tag_name": "v2.3.0",
+  "assets": [
+    {
+      "browser_download_url": "https://drive.usercontent.google.com/download?id=1L-dZN2USU9NhQQkWCruH8FbvyGxo2NdC&export=download&confirm=t"
+    }
+  ],
+  "body": "Min TV 测试版v2：新增自动更新（更新源指向自家仓库）；激活码改为6位数字；频道重组15组、摘除死源113条（共218台）；新图标与开机画面。"
+}
